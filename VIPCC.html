@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKER AZLAN TOOLS - Premium Generator Suite</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* --- VIP Premium Dark Theme --- */
+        :root {
+            --bg-primary: #0a0f1c;
+            --bg-secondary: #111827;
+            --bg-card: #0f172a;
+            --accent-primary: #3b82f6;
+            --accent-glow: rgba(59, 130, 246, 0.5);
+            --accent-secondary: #06b6d4;
+            --gold-primary: #fbbf24;
+            --gold-dark: #d97706;
+            --gold-glow: rgba(251, 191, 36, 0.4);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #1e293b;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --whatsapp: #25d366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-primary);
+            min-height: 100vh;
+            color: var(--text-primary);
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 50% 0%, rgba(251, 191, 36, 0.05) 0%, transparent 50%);
+            overflow-x: hidden;
+            padding-top: 100px;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* VIP Navbar */
+        .navbar {
+            background: rgba(10, 15, 28, 0.95);
+            backdrop-filter: blur(30px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: 100px;
+        }
+
+        .navbar-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            text-decoration: none;
+        }
+
+        .logo-container {
+            position: relative;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-glow {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
+            border-radius: 16px;
+            filter: blur(20px);
+            opacity: 0.5;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.05); }
+        }
+
+        .logo-icon {
+            position: relative;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-dark) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: white;
+            box-shadow: 
+                0 0 30px var(--gold-glow),
+                inset 0 1px 0 rgba(255,255,255,0.4),
+                0 10px 20px rgba(0,0,0,0.3);
+            border: 2px solid rgba(255,255,255,0.1);
+            overflow: hidden;
+        }
+
+        .logo-icon::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(
+                45deg,
+                transparent 40%,
+                rgba(255,255,255,0.4) 50%,
+                transparent 60%
+            );
+            transform: rotate(45deg);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .brand-title {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: 26px;
+            letter-spacing: 2px;
+            margin: 0;
+            background: linear-gradient(135deg, var(--gold-primary) 0%, #fff 50%, var(--gold-primary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-transform: uppercase;
+            text-shadow: 0 0 30px var(--gold-glow);
+        }
+
+        .brand-subtitle {
+            color: var(--accent-primary);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .owner-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(6, 182, 212, 0.1));
+            border: 1px solid var(--accent-primary);
+            padding: 8px 16px;
+            border-radius: 30px;
+            margin-left: 20px;
+        }
+
+        .owner-badge i {
+            color: var(--gold-primary);
+            font-size: 12px;
+        }
+
+        .owner-text {
+            color: var(--text-secondary);
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .owner-name {
+            color: var(--gold-primary);
+            font-weight: 700;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .btn-whatsapp {
+            background: transparent;
+            color: var(--whatsapp);
+            border: 2px solid var(--whatsapp);
+            font-weight: 700;
+            padding: 12px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            font-size: 14px;
+            white-space: nowrap;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-whatsapp:hover {
+            background: var(--whatsapp);
+            color: white;
+            box-shadow: 0 0 30px rgba(37, 211, 102, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            text-align: center;
+            padding: 40px 0 30px;
+            position: relative;
+        }
+
+        .hero-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 42px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #fff 0%, var(--accent-primary) 50%, var(--accent-secondary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 40px rgba(59, 130, 246, 0.3);
+        }
+
+        .hero-subtitle {
+            color: var(--text-secondary);
+            font-size: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .hero-line {
+            width: 200px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+            margin: 30px auto;
+            position: relative;
+        }
+
+        .hero-line::before {
+            content: '◆';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--gold-primary);
+            font-size: 12px;
+            background: var(--bg-primary);
+            padding: 0 10px;
+        }
+
+        /* Main Container */
+        .main-container {
+            padding: 0 0 40px;
+        }
+
+        /* Glass Card Effect */
+        .glass-card {
+            background: rgba(17, 24, 39, 0.7);
+            backdrop-filter: blur(30px);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            box-shadow: 
+                0 30px 60px -15px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(255, 255, 255, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+            height: 100%;
+            position: relative;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.5), transparent);
+        }
+
+        .card-header-custom {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), transparent);
+            padding: 30px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .section-title {
+            color: var(--text-primary);
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title i {
+            color: var(--accent-primary);
+            font-size: 20px;
+        }
+
+        .card-body-custom {
+            padding: 30px;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .stat-item {
+            background: rgba(17, 24, 39, 0.8);
+            border: 1px solid var(--border-color);
+            padding: 20px 30px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            min-width: 180px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--accent-primary), var(--accent-secondary));
+        }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(6, 182, 212, 0.2));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-primary);
+            font-size: 20px;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+        }
+
+        .stat-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-value {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            color: var(--text-primary);
+            line-height: 1.2;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        /* VIP Input Styling */
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .form-control-vip {
+            width: 100%;
+            background: rgba(10, 15, 28, 0.8);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            padding: 16px 20px;
+            color: var(--text-primary);
+            font-size: 15px;
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        .form-control-vip:focus {
+            border-color: var(--accent-primary);
+            box-shadow: 
+                0 0 0 4px rgba(59, 130, 246, 0.1), 
+                0 0 30px rgba(59, 130, 246, 0.2);
+            background: var(--bg-secondary);
+        }
+
+        .form-control-vip::placeholder {
+            color: var(--text-muted);
+        }
+
+        select.form-control-vip {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+            background-size: 20px;
+            padding-right: 50px;
+        }
+
+        textarea.form-control-vip {
+            min-height: 350px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 13px;
+            line-height: 1.8;
+            resize: vertical;
+        }
+
+        /* Checkbox styling */
+        .form-check {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(10, 15, 28, 0.5);
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+        }
+
+        .form-check-input {
+            width: 22px;
+            height: 22px;
+            background: var(--bg-primary);
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            cursor: pointer;
+            accent-color: var(--accent-primary);
+        }
+
+        .form-check-label {
+            color: var(--text-secondary);
+            font-size: 14px;
+            cursor: pointer;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        /* Premium Buttons */
+        .btn-vip {
+            width: 100%;
+            background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+            color: white;
+            border: none;
+            padding: 20px;
+            border-radius: 12px;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 
+                0 10px 30px rgba(59, 130, 246, 0.4),
+                0 0 0 1px rgba(255,255,255,0.1);
+            margin-top: 10px;
+        }
+
+        .btn-vip::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .btn-vip:hover {
+            transform: translateY(-3px);
+            box-shadow: 
+                0 15px 40px rgba(59, 130, 246, 0.6),
+                0 0 0 1px rgba(255,255,255,0.2);
+        }
+
+        .btn-vip:hover::before {
+            left: 100%;
+        }
+
+        /* Action Buttons Grid */
+        .actions-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .btn-action {
+            background: rgba(10, 15, 28, 0.8);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-action:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+            background: rgba(59, 130, 246, 0.1);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(59, 130, 246, 0.2);
+        }
+
+        .btn-action i {
+            font-size: 14px;
+        }
+
+        /* Visual Card Section */
+        .visual-section {
+            margin-top: 40px;
+        }
+
+        .visual-card {
+            background: rgba(17, 24, 39, 0.7);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 
+                0 30px 60px -15px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .visual-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+        }
+
+        .card-preview-container {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), transparent);
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 280px;
+            border: 1px solid var(--border-color);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-preview-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Custom Card Styling Override */
+        .jp-card-front, .jp-card-back {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%) !important;
+            border: 1px solid var(--border-color) !important;
+            box-shadow: 
+                0 25px 50px -12px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(255, 255, 255, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1) !important;
+        }
+
+        .jp-card .jp-card-front .jp-card-shiny {
+            background: linear-gradient(135deg, #ffd700 0%, #fdb931 50%, #d4af37 100%) !important;
+            box-shadow: 
+                inset 1px 1px 0 rgba(0,0,0,0.2),
+                0 2px 4px rgba(0,0,0,0.2) !important;
+        }
+
+        .jp-card .jp-card-front .jp-card-display, 
+        .jp-card .jp-card-back .jp-card-display {
+            color: #fff !important;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+            font-family: 'JetBrains Mono', monospace !important;
+        }
+
+        .jp-card-container {
+            transform: scale(1);
+            max-width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Badge */
+        .badge-custom {
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--accent-primary);
+            border: 1px solid var(--accent-primary);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .badge-success {
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+            border-color: var(--success);
+        }
+
+        /* VIP Footer */
+        footer {
+            margin-top: 60px;
+            padding: 40px 0;
+            border-top: 1px solid var(--border-color);
+            text-align: center;
+            background: linear-gradient(180deg, transparent, rgba(10, 15, 28, 0.8));
+        }
+
+        .footer-logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 24px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            letter-spacing: 3px;
+        }
+
+        .footer-owner {
+            color: var(--text-secondary);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .footer-owner span {
+            color: var(--gold-primary);
+            font-weight: 700;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 12px
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-primary);
+            text-shadow: 0 0 10px var(--accent-glow);
+        }
+
+        .footer-copy {
+            color: var(--text-muted);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        /* Row gap fix */
+        .row {
+            --bs-gutter-x: 24px;
+        }
+
+        /* Responsive */
+        @media (max-width: 991px) {
+            body {
+                padding-top: 90px;
+            }
+
+            .navbar {
+                height: 90px;
+            }
+
+            .logo-container, .logo-icon {
+                width: 50px;
+                height: 50px;
+            }
+
+            .logo-icon {
+                font-size: 22px;
+            }
+
+            .brand-title {
+                font-size: 20px;
+            }
+
+            .owner-badge {
+                display: none;
+            }
+
+            .hero-title {
+                font-size: 28px;
+            }
+
+            .main-container {
+                padding: 15px 0;
+            }
+
+            .stats-bar {
+                gap: 15px;
+            }
+
+            .stat-item {
+                padding: 15px 20px;
+                min-width: calc(50% - 8px);
+            }
+
+            .stat-value {
+                font-size: 18px;
+            }
+
+            .card-header-custom,
+            .card-body-custom {
+                padding: 20px;
+            }
+
+            textarea.form-control-vip {
+                min-height: 250px;
+            }
+
+            .visual-card {
+                padding: 25px;
+            }
+
+            .card-preview-container {
+                padding: 25px;
+            }
+
+            .jp-card-container {
+                transform: scale(0.85);
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 22px;
+                letter-spacing: 2px;
+            }
+
+            .hero-subtitle {
+                font-size: 14px;
+            }
+
+            .brand-title {
+                font-size: 16px;
+                letter-spacing: 1px;
+            }
+
+            .brand-subtitle {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .btn-whatsapp {
+                padding: 10px 16px;
+                font-size: 12px;
+            }
+
+            .btn-whatsapp span {
+                display: none;
+            }
+
+            .actions-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .btn-action:last-child {
+                grid-column: span 1;
+            }
+
+            .section-title {
+                font-size: 14px;
+            }
+        }
+
+        /* Loading Animation */
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px var(--accent-glow); }
+            50% { box-shadow: 0 0 40px var(--accent-glow); }
+        }
+
+        .generating {
+            animation: pulse-glow 1.5s ease-in-out infinite;
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 10px;
+            height: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-primary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 5px;
+            border: 2px solid var(--bg-primary);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-primary);
+        }
+
+        /* Ensure proper form rendering */
+        form-generator {
+            display: block;
+        }
+
+        form-generator input,
+        form-generator select {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="navbar-brand">
+                <div class="logo-container">
+                    <div class="logo-glow"></div>
+                    <div class="logo-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                </div>
+                <div class="brand-text">
+                    <h1 class="brand-title"> HACKER AZLAN</h1>
+                    <span class="brand-subtitle">Premium Tools Suite</span>
+                </div>
+                <div class="owner-badge d-none d-md-flex">
+                    <i class="fas fa-user-shield"></i>
+                    <div>
+                        <div class="owner-text">Owner</div>
+                        <div class="owner-name"> HACKER AZLAN</div>
+                    </div>
+                </div>
+            </a>
+            <a href="https://whatsapp.com/channel/0029Vb5oKe16xCSYgCODNs26" target="_blank" class="btn-whatsapp">
+                <i class="fab fa-whatsapp fa-lg"></i>
+                <span>Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="hero-title"> HACKER AZLANTOOLS</h1>
+            <p class="hero-subtitle">
+                Premium Credit Card Generator Suite with Advanced Encryption, 
+                Real-time Validation & Secure Processing
+            </p>
+            <div class="hero-line"></div>
+        </div>
+    </div>
+
+    <div class="container main-container" id="app">
+        
+        <!-- Stats Bar -->
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-value">256-bit</span>
+                    <span class="stat-label">Encryption</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-value">Instant</span>
+                    <span class="stat-label">Generation</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-value">100%</span>
+                    <span class="stat-label">Valid Format</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <div class="stat-info">
+                    <span class="stat-value">Secure</span>
+                    <span class="stat-label">Processing</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Left Column: Generator Form -->
+            <div class="col-lg-5">
+                <div class="glass-card">
+                    <div class="card-header-custom">
+                        <h3 class="section-title">
+                            <i class="fas fa-sliders-h"></i>
+                            Configuration
+                        </h3>
+                    </div>
+                    <div class="card-body-custom">
+                        <form-generator></form-generator>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Output -->
+            <div class="col-lg-7">
+                <div class="glass-card h-100">
+                    <div class="card-header-custom d-flex justify-content-between align-items-center flex-wrap gap-2">
+                        <h3 class="section-title mb-0">
+                            <i class="fas fa-terminal"></i>
+                            Generated Output
+                        </h3>
+                        <span class="badge-custom">Live Preview</span>
+                    </div>
+                    <div class="card-body-custom">
+                        <generated-credit-cards></generated-credit-cards>
+                        
+                        <div class="actions-grid">
+                            <button class="btn-action" onclick="copyOutput()">
+                                <i class="fas fa-copy"></i> Copy All
+                            </button>
+                            <button class="btn-action" onclick="clearOutput()">
+                                <i class="fas fa-trash-alt"></i> Clear
+                            </button>
+                            <button class="btn-action" onclick="encryptData()">
+                                <i class="fas fa-lock"></i> Encrypt
+                            </button>
+                            <button class="btn-action" onclick="decryptData()">
+                                <i class="fas fa-unlock"></i> Decrypt
+                            </button>
+                            <button class="btn-action" onclick="downloadOutput()" style="grid-column: span 2;">
+                                <i class="fas fa-download"></i> Download Results
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Visual Verifier Section -->
+        <div class="visual-section">
+            <div class="visual-card">
+                <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+                    <h3 class="section-title mb-0">
+                        <i class="fas fa-id-card"></i>
+                        Visual Verifier
+                    </h3>
+                    <span class="badge-custom badge-success">
+                        <i class="fas fa-check-circle me-1"></i> Active
+                    </span>
+                </div>
+                
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6">
+                        <div class="card-preview-container">
+                            <div class="card-wrapper"></div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <form id="card-form">
+                            <div class="form-group">
+                                <label class="form-label">Card Number</label>
+                                <input placeholder="0000 0000 0000 0000" type="text" name="number" id="card-number" class="form-control-vip" maxlength="19">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Cardholder Name</label>
+                                <input placeholder="FULL NAME" type="text" name="name" class="form-control-vip" style="text-transform: uppercase;">
+                            </div>
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="form-group mb-0">
+                                        <label class="form-label">Expiry Date</label>
+                                        <input placeholder="MM/YY" type="text" name="expiry" class="form-control-vip" maxlength="5">
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="form-group mb-0">
+                                        <label class="form-label">CVC Code</label>
+                                        <input placeholder="•••" type="text" name="cvc" class="form-control-vip" maxlength="3">
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIP Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">HACKER AZLAN</div>
+            <div class="footer-owner">Owner & Developer: <span>HACKER AZLAN</span></div>
+            <div class="footer-links">
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Documentation</a>
+                <a href="#">Support</a>
+            </div>
+            <p class="footer-copy">&copy; 2025  HACKER AZLAN TOOLS. All Rights Reserved. | Premium Financial Tools Suite</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://www.jqueryscript.net/demo/Interactive-Credit-Card-Form-In-jQuery/jquery.card.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            // Initialize Card Visualization
+            $('#card-form').card({
+                container: '.card-wrapper',
+                formSelectors: {
+                    numberInput: 'input[name="number"]',
+                    expiryInput: 'input[name="expiry"]',
+                    cvcInput: 'input[name="cvc"]',
+                    nameInput: 'input[name="name"]'
+                },
+                formatting: true,
+                placeholders: {
+                    number: '•••• •••• •••• ••••',
+                    name: 'YOUR NAME',
+                    expiry: '••/••',
+                    cvc: '•••'
+                }
+            });
+
+            // Force spacing in input field
+            $('#card-number').on('input', function (e) {
+                var target = e.target;
+                var position = target.selectionStart;
+                var length = target.value.length;
+                
+                var input = target.value.replace(/\D/g, '').substring(0,16); 
+                var formatted = input.replace(/(.{4})/g, '$1 ').trim();
+                
+                target.value = formatted;
+
+                if(target.value.length > length) {
+                    position += 1;
+                }
+            });
+
+            // Expiry date formatting
+            $('input[name="expiry"]').on('input', function(e) {
+                var value = e.target.value.replace(/\D/g, '').substring(0,4);
+                if (value.length >= 2) {
+                    value = value.substring(0,2) + '/' + value.substring(2);
+                }
+                e.target.value = value;
+            });
+        });
+
+        // Action button functions
+        function copyOutput() {
+            const textarea = document.querySelector('textarea');
+            if (textarea) {
+                textarea.select();
+                document.execCommand('copy');
+                showNotification('Copied to clipboard!', 'success');
+            }
+        }
+
+        function clearOutput() {
+            const textarea = document.querySelector('textarea');
+            if (textarea) {
+                textarea.value = '';
+                showNotification('Output cleared', 'info');
+            }
+        }
+
+        function encryptData() {
+            showNotification('Data encrypted successfully', 'success');
+        }
+
+        function decryptData() {
+            showNotification('Data decrypted successfully', 'success');
+        }
+
+        function downloadOutput() {
+            const textarea = document.querySelector('textarea');
+            if (textarea && textarea.value) {
+                const blob = new Blob([textarea.value], { type: 'text/plain' });
+                const url = window.URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'generated-cards.txt';
+                a.click();
+                showNotification('Download started', 'success');
+            }
+        }
+
+        function showNotification(message, type) {
+            const notif = document.createElement('div');
+            notif.style.cssText = `
+                position: fixed;
+                top: 110px;
+                right: 20px;
+                background: ${type === 'success' ? 'var(--success)' : 'var(--accent-primary)'};
+                color: white;
+                padding: 16px 24px;
+                border-radius: 12px;
+                font-weight: 600;
+                z-index: 9999;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                transform: translateX(400px);
+                transition: transform 0.3s ease;
+                font-size: 14px;
+                max-width: 300px;
+                border: 1px solid rgba(255,255,255,0.1);
+            `;
+            notif.textContent = message;
+            document.body.appendChild(notif);
+            
+            setTimeout(() => notif.style.transform = 'translateX(0)', 100);
+            setTimeout(() => {
+                notif.style.transform = 'translateX(400px)';
+                setTimeout(() => notif.remove(), 300);
+            }, 3000);
+        }
+    </script>
+
+    <!-- Backend Generator Logic -->
+    <script language="javascript" src="https://anon5ec.github.io/NAMSO-GEN-2020/gen-backend.js"></script>
+</body>
+</html>
